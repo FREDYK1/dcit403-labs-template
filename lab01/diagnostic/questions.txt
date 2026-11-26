@@ -1,0 +1,3 @@
+What is a rational agent, in one sentence?
+Give one example of a fully observable environment and one example of a partially observable environment.
+In an LLM agent, what plays the role of the percept sequence?
